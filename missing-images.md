@@ -1,8 +1,8 @@
 # Imágenes de badges pendientes
 
-_Generado por el portal el 2026-11-25. **No editar a mano**: se reescribe completo en cada sincronización. Los datos de cada badge vienen de la base de datos del portal y están también, en formato máquina, en [`badges.yaml`](badges.yaml)._
+_Generado por el portal el 2026-12-07. **No editar a mano**: se reescribe completo en cada sincronización. Los datos de cada badge vienen de la base de datos del portal y están también, en formato máquina, en [`badges.yaml`](badges.yaml)._
 
-Faltan **8** imágenes de **181** badges activos (6 marcadas para regenerar, 2 sin imagen).
+Faltan **9** imágenes de **182** badges activos (6 marcadas para regenerar, 3 sin imagen).
 
 ## Cómo generar una imagen
 
@@ -50,6 +50,7 @@ Si generas sobre fondo negro (lo que piden las reglas duras), recorta el disco y
 |------|---------|--------|
 | [`badge-community-pillar`](#badge-community-pillar--community-pillar) | `badge-community-pillar.png` | 🔄 regenerar |
 | [`badge-community-veteran`](#badge-community-veteran--community-veteran) | `badge-community-veteran.png` | 🔄 regenerar |
+| [`badge-evento-winter-party-2026`](#badge-evento-winter-party-2026--winter-party-2026) | `badge-evento-winter-party-2026.png` | ❌ pendiente |
 | [`badge-first-assembly`](#badge-first-assembly--first-assembly) | `badge-first-assembly.png` | 🔄 regenerar |
 | [`badge-hackspace-hero`](#badge-hackspace-hero--hackspace-hero) | `badge-hackspace-hero.png` | 🔄 regenerar |
 | [`badge-hackspace-legend`](#badge-hackspace-legend--hackspace-legend) | `badge-hackspace-legend.png` | 🔄 regenerar |
@@ -111,6 +112,24 @@ Si generas sobre fondo negro (lo que piden las reglas duras), recorta el disco y
 **Criterios para conseguirlo**:
 
 > Asistir a 10 reuniones mensuales.
+
+**Sin pista visual**: no hay `visual` definido para este badge. Deriva el motivo principal de la descripción y los criterios de arriba — un objeto o acción reconocible, no una escena.
+
+### `badge-evento-winter-party-2026` — Winter Party 2026
+
+- **Fichero a crear**: `badge-evento-winter-party-2026.png`
+- **Estado**: ❌ pendiente
+- **Título que debe aparecer en la imagen**: `Winter Party 2026`
+- **Categoría**: eventos
+- **Itinerario**: `track-eventos` — ver `tracks` en `badges.yaml`
+
+**Motivo del badge** (lo que se le cuenta al socio):
+
+> Celebró la fiesta de Navidad / Winter Party 2026 del Makespace.
+
+**Criterios para conseguirlo**:
+
+> Asistir a la Winter Party del Makespace, 12 de diciembre de 2026.
 
 **Sin pista visual**: no hay `visual` definido para este badge. Deriva el motivo principal de la descripción y los criterios de arriba — un objeto o acción reconocible, no una escena.
 
