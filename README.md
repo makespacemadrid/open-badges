@@ -27,7 +27,7 @@ a mano: se sobreescriben en el siguiente push.
 <!-- badgegen:tables:start -->
 ## Catálogo de badges
 
-_Generado por el portal desde su base de datos (182 badges activos: 147 con imagen en este repo, 26 con imagen sólo en el portal, 9 por generar). Los pendientes, con su descripción y la receta de generación, están en [`missing-images.md`](missing-images.md)._
+_Generado por el portal desde su base de datos (182 badges activos: 148 con imagen en este repo, 26 con imagen sólo en el portal, 8 por generar). Los pendientes, con su descripción y la receta de generación, están en [`missing-images.md`](missing-images.md)._
 
 _El estado "en el repo" se comprueba contra el árbol de `main`, no contra la base de datos: un badge puede tener imagen en el portal y no estar respaldado aquí._
 
@@ -186,7 +186,7 @@ _El estado "en el repo" se comprueba contra el árbol de `main`, no contra la ba
 | `badge-evento-aniversario2026` | Aniversario 2026 (6+7 años) | `badge-evento-aniversario2026.png` | ⬆️ sin respaldar |
 | `badge-evento-codemotion2026` | Codemotion 2026 | `badge-evento-codemotion2026.png` | ⬆️ sin respaldar |
 | `badge-evento-nerdearla2025` | Nerdearla 2025 | `badge-evento-nerdearla2025.png` | ⬆️ sin respaldar |
-| `badge-evento-winter-party-2026` | Winter Party 2026 | `badge-evento-winter-party-2026.png` | ❌ pendiente |
+| `badge-evento-winter-party-2026` | Winter Party 2026 | `badge-evento-winter-party-2026.png` | ✅ en el repo |
 | `badge-first-assembly` | First Assembly | `badge-first-assembly.png` | 🔄 regenerar |
 | `badge-first-hack` | First Hack | `badge-first-hack.png` | ✅ en el repo |
 | `badge-hackspace-elder` | Hackspace Elder | `badge-hackspace-elder.png` | ✅ en el repo |

@@ -564,8 +564,8 @@ badges:
     category: eventos
     description: Celebró la fiesta de Navidad / Winter Party 2026 del Makespace.
     criteria: Asistir a la Winter Party del Makespace, 12 de diciembre de 2026.
-    status: missing
-    repo_state: pending
+    status: ok
+    repo_state: backed_up
     issues: []
     track: track-eventos
   - slug: badge-extrusion-legend
