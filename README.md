@@ -27,7 +27,7 @@ a mano: se sobreescriben en el siguiente push.
 <!-- badgegen:tables:start -->
 ## Catálogo de badges
 
-_Generado por el portal desde su base de datos (182 badges activos: 148 con imagen en este repo, 26 con imagen sólo en el portal, 8 por generar). Los pendientes, con su descripción y la receta de generación, están en [`missing-images.md`](missing-images.md)._
+_Generado por el portal desde su base de datos (184 badges activos: 148 con imagen en este repo, 26 con imagen sólo en el portal, 10 por generar). Los pendientes, con su descripción y la receta de generación, están en [`missing-images.md`](missing-images.md)._
 
 _El estado "en el repo" se comprueba contra el árbol de `main`, no contra la base de datos: un badge puede tener imagen en el portal y no estar respaldado aquí._
 
@@ -189,6 +189,7 @@ _El estado "en el repo" se comprueba contra el árbol de `main`, no contra la ba
 | `badge-evento-winter-party-2026` | Winter Party 2026 | `badge-evento-winter-party-2026.png` | ✅ en el repo |
 | `badge-first-assembly` | First Assembly | `badge-first-assembly.png` | 🔄 regenerar |
 | `badge-first-hack` | First Hack | `badge-first-hack.png` | ✅ en el repo |
+| `badge-gotele-de-oro-2026` | Gotelé de Oro 2026 | `badge-gotele-de-oro-2026.png` | ❌ pendiente |
 | `badge-hackspace-elder` | Hackspace Elder | `badge-hackspace-elder.png` | ✅ en el repo |
 | `badge-hackspace-hero` | Hackspace Hero | `badge-hackspace-hero.png` | 🔄 regenerar |
 | `badge-hackspace-immortal` | Hackspace Immortal | `badge-hackspace-immortal.png` | ⬆️ sin respaldar |
@@ -196,6 +197,7 @@ _El estado "en el repo" se comprueba contra el árbol de `main`, no contra la ba
 | `badge-hackspace-veteran` | Hackspace Veteran | `badge-hackspace-veteran.png` | ✅ en el repo |
 | `badge-hammer-time` | Hammer Time | `badge-hammer-time.png` | ✅ en el repo |
 | `badge-hot-pot` | Too hot to handle | `badge-hot-pot.png` | ⬆️ sin respaldar |
+| `badge-lo-importante-es-participar-2026` | Lo Importante es Participar 2026 | `badge-lo-importante-es-participar-2026.png` | ❌ pendiente |
 | `badge-marathon-member` | Marathon Member | `badge-marathon-member.png` | ✅ en el repo |
 | `badge-master-hacker` | Master Hacker | `badge-master-hacker.png` | ✅ en el repo |
 | `badge-space-regular` | Space Regular | `badge-space-regular.png` | ✅ en el repo |

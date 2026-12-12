@@ -750,6 +750,16 @@ badges:
     issues: []
     track: chore-basura
     track_level: 1
+  - slug: badge-gotele-de-oro-2026
+    name: Gotelé de Oro 2026
+    file: badge-gotele-de-oro-2026.png
+    category: eventos
+    description: Ganador del concurso navideño de diseño más feo de 2026, temática obras. ¡Enhorabuena,
+      campeón! Ahora toca terminar las obras.
+    criteria: "Ganar el concurso navideño de diseño más feo de 2026 (temática: obras)."
+    status: missing
+    repo_state: pending
+    issues: []
   - slug: badge-gotta-catch-em-all
     name: Gotta Catch 'Em All
     file: badge-gotta-catch-em-all.png
@@ -1183,6 +1193,15 @@ badges:
     issues: []
     track: chore-nevera
     track_level: 1
+  - slug: badge-lo-importante-es-participar-2026
+    name: Lo Importante es Participar 2026
+    file: badge-lo-importante-es-participar-2026.png
+    category: eventos
+    description: Participó en el concurso navideño de diseño más feo de 2026, temática obras.
+    criteria: "Presentar un diseño al concurso navideño de diseño más feo de 2026 (temática: obras)."
+    status: missing
+    repo_state: pending
+    issues: []
   - slug: badge-load-bearing-member
     name: Load-Bearing Member
     file: badge-load-bearing-member.png
