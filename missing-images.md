@@ -1,8 +1,8 @@
 # Imágenes de badges pendientes
 
-_Generado por el portal el 2026-12-12. **No editar a mano**: se reescribe completo en cada sincronización. Los datos de cada badge vienen de la base de datos del portal y están también, en formato máquina, en [`badges.yaml`](badges.yaml)._
+_Generado por el portal el 2026-12-13. **No editar a mano**: se reescribe completo en cada sincronización. Los datos de cada badge vienen de la base de datos del portal y están también, en formato máquina, en [`badges.yaml`](badges.yaml)._
 
-Faltan **10** imágenes de **184** badges activos (6 marcadas para regenerar, 4 sin imagen).
+Faltan **6** imágenes de **184** badges activos (6 marcadas para regenerar).
 
 ## Cómo generar una imagen
 
@@ -51,12 +51,8 @@ Si generas sobre fondo negro (lo que piden las reglas duras), recorta el disco y
 | [`badge-community-pillar`](#badge-community-pillar--community-pillar) | `badge-community-pillar.png` | 🔄 regenerar |
 | [`badge-community-veteran`](#badge-community-veteran--community-veteran) | `badge-community-veteran.png` | 🔄 regenerar |
 | [`badge-first-assembly`](#badge-first-assembly--first-assembly) | `badge-first-assembly.png` | 🔄 regenerar |
-| [`badge-gotele-de-oro-2026`](#badge-gotele-de-oro-2026--gotelé-de-oro-2026) | `badge-gotele-de-oro-2026.png` | ❌ pendiente |
 | [`badge-hackspace-hero`](#badge-hackspace-hero--hackspace-hero) | `badge-hackspace-hero.png` | 🔄 regenerar |
 | [`badge-hackspace-legend`](#badge-hackspace-legend--hackspace-legend) | `badge-hackspace-legend.png` | 🔄 regenerar |
-| [`badge-hotfix`](#badge-hotfix--hotfix) | `badge-hotfix.png` | ❌ pendiente |
-| [`badge-lo-importante-es-participar-2026`](#badge-lo-importante-es-participar-2026--lo-importante-es-participar-2026) | `badge-lo-importante-es-participar-2026.png` | ❌ pendiente |
-| [`badge-retroactive-hero`](#badge-retroactive-hero--retroactive-hero) | `badge-retroactive-hero.png` | ❌ pendiente |
 | [`i-break-it-i-fix-it`](#i-break-it-i-fix-it--i-break-it-i-fix-it) | `badge-i-break-it-i-fix-it.png` | 🔄 regenerar |
 
 ## Máquinas
@@ -134,23 +130,6 @@ Si generas sobre fondo negro (lo que piden las reglas duras), recorta el disco y
 
 **Sin pista visual**: no hay `visual` definido para este badge. Deriva el motivo principal de la descripción y los criterios de arriba — un objeto o acción reconocible, no una escena.
 
-### `badge-gotele-de-oro-2026` — Gotelé de Oro 2026
-
-- **Fichero a crear**: `badge-gotele-de-oro-2026.png`
-- **Estado**: ❌ pendiente
-- **Título que debe aparecer en la imagen**: `Gotelé de Oro 2026`
-- **Categoría**: eventos
-
-**Motivo del badge** (lo que se le cuenta al socio):
-
-> Ganador del concurso navideño de diseño más feo de 2026, temática obras. ¡Enhorabuena, campeón! Ahora toca terminar las obras.
-
-**Criterios para conseguirlo**:
-
-> Ganar el concurso navideño de diseño más feo de 2026 (temática: obras).
-
-**Sin pista visual**: no hay `visual` definido para este badge. Deriva el motivo principal de la descripción y los criterios de arriba — un objeto o acción reconocible, no una escena.
-
 ### `badge-hackspace-hero` — Hackspace Hero
 
 - **Fichero a crear**: `badge-hackspace-hero.png`
@@ -184,59 +163,6 @@ Si generas sobre fondo negro (lo que piden las reglas duras), recorta el disco y
 **Criterios para conseguirlo**:
 
 > Asistir a 25 sesiones de Hack the Space.
-
-**Sin pista visual**: no hay `visual` definido para este badge. Deriva el motivo principal de la descripción y los criterios de arriba — un objeto o acción reconocible, no una escena.
-
-### `badge-lo-importante-es-participar-2026` — Lo Importante es Participar 2026
-
-- **Fichero a crear**: `badge-lo-importante-es-participar-2026.png`
-- **Estado**: ❌ pendiente
-- **Título que debe aparecer en la imagen**: `Lo Importante es Participar 2026`
-- **Categoría**: eventos
-
-**Motivo del badge** (lo que se le cuenta al socio):
-
-> Participó en el concurso navideño de diseño más feo de 2026, temática obras.
-
-**Criterios para conseguirlo**:
-
-> Presentar un diseño al concurso navideño de diseño más feo de 2026 (temática: obras).
-
-**Sin pista visual**: no hay `visual` definido para este badge. Deriva el motivo principal de la descripción y los criterios de arriba — un objeto o acción reconocible, no una escena.
-
-## Membresía
-
-### `badge-hotfix` — Hotfix
-
-- **Fichero a crear**: `badge-hotfix.png`
-- **Estado**: ❌ pendiente
-- **Título que debe aparecer en la imagen**: `Hotfix`
-- **Categoría**: membresia
-
-**Motivo del badge** (lo que se le cuenta al socio):
-
-> Detectaste el bug en tus cuotas y lo parcheaste en producción. Todo vuelve a estar en verde.
-
-**Criterios para conseguirlo**:
-
-> Regularizar uno o dos meses de cuota atrasados.
-
-**Sin pista visual**: no hay `visual` definido para este badge. Deriva el motivo principal de la descripción y los criterios de arriba — un objeto o acción reconocible, no una escena.
-
-### `badge-retroactive-hero` — Retroactive Hero
-
-- **Fichero a crear**: `badge-retroactive-hero.png`
-- **Estado**: ❌ pendiente
-- **Título que debe aparecer en la imagen**: `Retroactive Hero`
-- **Categoría**: membresia
-
-**Motivo del badge** (lo que se le cuenta al socio):
-
-> Viajaste al pasado y arreglaste tus cuentas. El timeline está en orden.
-
-**Criterios para conseguirlo**:
-
-> Regularizar de una vez al menos 3 meses de cuota atrasados.
 
 **Sin pista visual**: no hay `visual` definido para este badge. Deriva el motivo principal de la descripción y los criterios de arriba — un objeto o acción reconocible, no una escena.
 
