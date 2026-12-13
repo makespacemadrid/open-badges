@@ -20,7 +20,14 @@ URL base del catálogo en el portal: `https://cdn.jsdelivr.net/gh/makespacemadri
 - **[`AGENTS.md`](AGENTS.md)** — empieza por aquí si eres un agente.
 
 El catálogo de abajo, `missing-images.md` y `badges.yaml` **los escribe el portal**. No los edites
-a mano: se sobreescriben en el siguiente push.
+a mano. El portal los vuelve a generar al sincronizar con `main`.
+
+## Concurso navideño de diseño de 2026
+
+El concurso de diseño más feo de 2026 tuvo como tema las obras.
+
+- [Gotelé de Oro 2026](badge-gotele-de-oro-2026.png) premia al diseño ganador, «HOHOrmigon», con Papá Noel y su hormigonera.
+- [Lo Importante es Participar 2026](badge-lo-importante-es-participar-2026.png) reconoce a quienes presentaron un diseño, con un cono de obra y un gorro de Papá Noel.
 
 ---
 
