@@ -30,7 +30,7 @@ inlay_back    = 0.6;   // insertos del dorso (3 capas a 0.2)
 // Dorso: toda la cara es del color del cuerpo (margen del QR) salvo los módulos
 // del QR y un borde fino. El QR se hace lo más grande posible dejando
 // `qr_corner_quiet` módulos de margen en las esquinas; en los lados sale mayor.
-back_rim        = 0.6; // borde del dorso, del color de los detalles
+back_rim        = 1.0; // borde del dorso, del color de los detalles
 qr_corner_quiet = 1;   // módulos de margen en las esquinas del QR
 
 // Llavero (opcional): pestaña con agujero en la parte superior
@@ -72,8 +72,13 @@ module hole2d() {
 
 // Detalles del frente (texto, copo, anillo, chispas): las zonas amarillas del
 // arte original, vistas desde fuera (sin espejo).
+// El aro exterior se prolonga hasta el borde del disco (en el arte original
+// quedaba un reborde fino del otro color por fuera).
+ring_fill_from = 0.95; // × R: por encima de los puntos del aro (≤ 0,934 R)
+
 module front_details2d() {
     scale(diameter / art_diameter()) front_art();
+    difference() { circle(r = R); circle(r = ring_fill_from * R); }
 }
 
 module qr_dark2d() {
@@ -111,7 +116,7 @@ module details_face2d(face) {
     intersection() {
         plate2d();
         if (face == "front")
-            mirror([1, 0]) intersection() { front_details2d(); circle(r = R - 0.2); }
+            mirror([1, 0]) front_details2d();
         else back_details2d();
     }
 }
