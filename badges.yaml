@@ -757,8 +757,8 @@ badges:
     description: Ganador del concurso navideño de diseño más feo de 2026, temática obras. ¡Enhorabuena,
       campeón! Ahora toca terminar las obras.
     criteria: "Ganar el concurso navideño de diseño más feo de 2026 (temática: obras)."
-    status: missing
-    repo_state: pending
+    status: ok
+    repo_state: backed_up
     issues: []
   - slug: badge-gotta-catch-em-all
     name: Gotta Catch 'Em All
@@ -911,8 +911,8 @@ badges:
     category: membresia
     description: Detectaste el bug en tus cuotas y lo parcheaste en producción. Todo vuelve a estar en verde.
     criteria: Regularizar uno o dos meses de cuota atrasados.
-    status: missing
-    repo_state: pending
+    status: ok
+    repo_state: backed_up
     issues: []
   - slug: badge-human-readme
     name: Human README
@@ -1199,8 +1199,8 @@ badges:
     category: eventos
     description: Participó en el concurso navideño de diseño más feo de 2026, temática obras.
     criteria: "Presentar un diseño al concurso navideño de diseño más feo de 2026 (temática: obras)."
-    status: missing
-    repo_state: pending
+    status: ok
+    repo_state: backed_up
     issues: []
   - slug: badge-load-bearing-member
     name: Load-Bearing Member
@@ -1574,8 +1574,8 @@ badges:
     category: membresia
     description: Viajaste al pasado y arreglaste tus cuentas. El timeline está en orden.
     criteria: Regularizar de una vez al menos 3 meses de cuota atrasados.
-    status: missing
-    repo_state: pending
+    status: ok
+    repo_state: backed_up
     issues: []
   - slug: badge-sanitize-input
     name: Sanitize Input
